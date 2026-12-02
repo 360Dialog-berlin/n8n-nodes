@@ -840,10 +840,9 @@ export class Dialog360 implements INodeType {
 					});
 					continue;
 				}
-				// dialog360ApiRequest already wraps API failures in NodeApiError.
-				if (error instanceof NodeApiError || error instanceof NodeOperationError) {
-					// eslint-disable-next-line @n8n/community-nodes/require-node-api-error -- already a wrapped n8n error; re-wrapping would mangle it
-					throw error;
+				// Both constructors return an error of their own type unchanged
+				if (error instanceof NodeApiError) {
+					throw new NodeApiError(this.getNode(), error as unknown as JsonObject, { itemIndex: i });
 				}
 				throw new NodeOperationError(this.getNode(), error as Error, { itemIndex: i });
 			}

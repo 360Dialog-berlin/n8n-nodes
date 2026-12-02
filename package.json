@@ -1,6 +1,6 @@
 {
   "name": "@360dialog/n8n-nodes-360dialog",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "360dialog WhatsApp Messaging API node for n8n: send text, media, interactive and template messages, mark messages as read, download inbound media, and trigger workflows on inbound messages and status updates",
   "license": "MIT",
   "homepage": "https://github.com/360Dialog-berlin/n8n-nodes",

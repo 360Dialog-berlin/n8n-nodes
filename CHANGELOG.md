@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Add npm provenance
+
 ## 1.0.0
 
 Published as `@360dialog/n8n-nodes-360dialog` from github.com/360Dialog-berlin/n8n-nodes. It replaces `@pmartino/n8n-nodes-360dialog` 0.3.0.

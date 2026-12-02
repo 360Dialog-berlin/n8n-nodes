@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Wrap rethrown errors in NodeApiError
+
 ## 1.0.1
 
 - Add npm provenance
